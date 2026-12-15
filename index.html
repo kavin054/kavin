@@ -1,287 +1,518 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kavin | Developer Portfolio</title>
+    <meta name="theme-color" content="#050910">
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Kavin S - Creative Developer and Technology Enthusiast. Explore my portfolio, skills and projects.">
 
+    <title>Kavin  | Creative Developer</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="background-glow"></div>
-    <div class="cursor-glow"></div>
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">K</div>
+        <div class="loader-bar">
+            <span></span>
+        </div>
+        <p>BUILDING DIGITAL EXPERIENCE</p>
+    </div>
+
+    <!-- BACKGROUND -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-glow glow-three"></div>
+
+    <div class="grid-background"></div>
+    <div class="spotlight" id="spotlight"></div>
+
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
 
     <!-- NAVBAR -->
-    <nav class="navbar glass">
-       <a href="#" class="logo">KAVIN <span>S</span></a>
+    <header class="navbar" id="navbar">
 
-        <div class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+        <a href="#home" class="logo">
+            KAVIN<span>S</span>
+        </a>
 
-        <button class="menu-btn" id="menuBtn">☰</button>
-    </nav>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
 
+        <a href="#contact" class="nav-contact">
+            Let's Talk <span>↗</span>
+        </a>
 
-    <!-- HERO SECTION -->
-    <section class="hero section" id="home">
+        <button class="menu-button" id="menuButton"
+            aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
 
-        <div class="hero-content reveal">
+    </header>
 
-            <span class="availability">
-                <span class="dot"></span>
-                Available for opportunities
-            </span>
+    <main>
 
-            <p class="hello">HELLO, I'M</p>
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
 
-            <h1>KAVIN <span>S</span></h1>
+            <div class="hero-content">
 
-            <h2>
-                I'm a <span id="typing"></span>
-            </h2>
-
-            <p class="hero-description">
-                Building creative digital experiences through
-                technology, design and innovation.
-                Passionate about creating useful projects
-                and learning new technologies.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="primary-btn">Explore Projects ↗</a>
-                <a href="#contact" class="secondary-btn">Contact Me</a>
-            </div>
-
-            <div class="social-text">
-                CREATIVE MINDSET • TECH ENTHUSIAST • DEVELOPER
-            </div>
-
-        </div>
-
-        <div class="hero-visual reveal">
-
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-
-            <div class="profile-card glass">
-                <div class="profile-icon">K.</div>
-                <h3>Creative Developer</h3>
-                <p>Turning ideas into digital experiences.</p>
-
-                <div class="profile-tags">
-                    <span>Design</span>
-                    <span>Code</span>
-                    <span>Innovation</span>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    AVAILABLE FOR OPPORTUNITIES
                 </div>
-            </div>
 
-            <div class="floating-icon icon-one">✦</div>
-            <div class="floating-icon icon-two">&lt;/&gt;</div>
-            <div class="floating-icon icon-three">✧</div>
+                <p class="eyebrow">HELLO, I'M</p>
 
-        </div>
+                <h1>
+                    KAVIN
+                    <span class="gradient-text">S</span>
+                </h1>
 
-    </section>
+                <h2 class="hero-subtitle">
+                    I am a <span id="typing"></span><span class="cursor">|</span>
+                </h2>
 
-
-    <!-- ABOUT SECTION -->
-    <section class="section about" id="about">
-
-        <div class="section-heading reveal">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me.</span></h2>
-        </div>
-
-        <div class="about-card glass reveal">
-
-            <div class="about-number">01</div>
-
-            <div>
-                <h3>Technology meets creativity.</h3>
-
-                <p>
-                    I'm a B.Tech Information Technology student
-                    interested in web development, UI/UX design
-                    and emerging technologies.
-
-                    I enjoy transforming ideas into real-world
-                    digital solutions and continuously improving
-                    my development skills.
+                <p class="hero-description">
+                    A technology enthusiast passionate about
+                    building creative digital experiences.
+                    I explore ideas, learn new technologies
+                    and transform concepts into reality.
                 </p>
-            </div>
 
-        </div>
+                <div class="hero-buttons">
 
-    </section>
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
 
+                    <a href="#about" class="btn btn-secondary">
+                        About Me
+                    </a>
 
-    <!-- SKILLS SECTION -->
-    <section class="section skills" id="skills">
-
-        <div class="section-heading reveal">
-            <p>WHAT I WORK WITH</p>
-            <h2>My <span>Skills.</span></h2>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">🌐</div>
-                <h3>HTML</h3>
-                <p>Web Structure</p>
-                <div class="skill-line"><span style="width:85%"></span></div>
-            </div>
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">🎨</div>
-                <h3>CSS</h3>
-                <p>Web Styling & UI</p>
-                <div class="skill-line"><span style="width:75%"></span></div>
-            </div>
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">⚡</div>
-                <h3>JavaScript</h3>
-                <p>Interactive Websites</p>
-                <div class="skill-line"><span style="width:60%"></span></div>
-            </div>
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">💻</div>
-                <h3>C / C++</h3>
-                <p>Programming</p>
-                <div class="skill-line"><span style="width:65%"></span></div>
-            </div>
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">☕</div>
-                <h3>Java</h3>
-                <p>Problem Solving</p>
-                <div class="skill-line"><span style="width:55%"></span></div>
-            </div>
-
-            <div class="skill-card glass reveal">
-                <div class="skill-icon">✏️</div>
-                <h3>Figma</h3>
-                <p>UI/UX Design</p>
-                <div class="skill-line"><span style="width:80%"></span></div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section class="section projects" id="projects">
-
-        <div class="section-heading reveal">
-            <p>MY CREATIVE WORK</p>
-            <h2>Featured <span>Projects.</span></h2>
-        </div>
-
-        <div class="projects-grid">
-
-            <div class="project-card glass reveal">
-                <div class="project-top">
-                    <span>01 / UI UX</span>
-                    <span>↗</span>
                 </div>
-                <div class="project-art roomio">R.</div>
-                <h3>Roomio</h3>
-                <p>
-                    A PG finder platform with roommate matching,
-                    nearby transport and booking features.
-                </p>
-                <div class="project-tags">
-                    <span>Figma</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
+
+                <div class="hero-bottom">
+                    <span>DESIGN</span>
+                    <span class="separator"></span>
+                    <span>DEVELOPMENT</span>
+                    <span class="separator"></span>
+                    <span>INNOVATION</span>
                 </div>
+
             </div>
 
-            <div class="project-card glass reveal">
-                <div class="project-top">
-                    <span>02 / AI PROJECT</span>
-                    <span>↗</span>
+            <!-- PROFILE CARD -->
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="profile-card glass" id="profileCard">
+
+                    <div class="profile-top">
+                        <span>PERSONAL PROFILE</span>
+                        <span class="sparkle">✦</span>
+                    </div>
+
+                    <div class="profile-avatar">
+                        K
+                    </div>
+
+                    <h3>Kavin S</h3>
+                    <p class="profile-role">Creative Developer</p>
+
+                    <div class="profile-line"></div>
+
+                    <div class="profile-detail">
+                        <span>Location</span>
+                        <strong>Tamil Nadu, India</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Education</span>
+                        <strong>B.Tech Information Technology</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Interests</span>
+                        <strong>Technology & Design</strong>
+                    </div>
+
+                    <div class="profile-tags">
+                        <span>Creative</span>
+                        <span>Curious</span>
+                        <span>Builder</span>
+                    </div>
+
+                    <div class="profile-bottom">
+                        <span>KEEP BUILDING</span>
+                        <span>∞</span>
+                    </div>
+
                 </div>
-                <div class="project-art mediguard">M.</div>
-                <h3>MediGuard AI</h3>
-                <p>
-                    An intelligent pharmacy management concept
-                    with inventory tracking and predictive forecasting.
-                </p>
-                <div class="project-tags">
-                    <span>AI</span>
-                    <span>Web</span>
-                    <span>Dashboard</span>
+
+                <div class="floating-card float-one glass">
+                    <span>✧</span>
+                    <p>Creative Mind</p>
                 </div>
+
+                <div class="floating-card float-two glass">
+                    <span>&lt;/&gt;</span>
+                    <p>Developer</p>
+                </div>
+
+                <div class="floating-card float-three glass">
+                    <span>✦</span>
+                </div>
+
             </div>
 
-            <div class="project-card glass reveal">
-                <div class="project-top">
-                    <span>03 / FITNESS APP</span>
-                    <span>↗</span>
-                </div>
-                <div class="project-art repwise">R+</div>
-                <h3>REPWISE</h3>
-                <p>
-                    A fitness application concept for calisthenics
-                    tracking, daily plans and nutrition.
-                </p>
-                <div class="project-tags">
-                    <span>UI Design</span>
-                    <span>Fitness</span>
-                    <span>App</span>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="section contact" id="contact">
-
-        <div class="contact-card glass reveal">
-
-            <p>HAVE A PROJECT IN MIND?</p>
-
-            <h2>Let's create something <span>amazing.</span></h2>
-
-            <p class="contact-description">
-                I'm always interested in learning,
-                building and exploring new ideas.
-            </p>
-
-            <a href="mailto:yourmail@gmail.com" class="primary-btn">
-                Let's Connect ↗
+            <a href="#about" class="scroll-down">
+                <span class="scroll-line"></span>
+                SCROLL TO EXPLORE
             </a>
 
-        </div>
+        </section>
 
-    </section>
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
 
+            <div class="section-heading reveal">
+                <span class="section-number">01 / ABOUT ME</span>
+                <h2>Beyond the <span class="gradient-text">ordinary</span></h2>
+                <p>Curiosity is where every great idea begins.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card glass reveal">
+
+                    <span class="card-label">MY JOURNEY</span>
+
+                    <h3>
+                        Learning today.
+                        <span class="gradient-text">Building tomorrow.</span>
+                    </h3>
+
+                    <p>
+                        I'm a B.Tech Information Technology student
+                        interested in software development, UI/UX
+                        design and emerging technologies.
+                    </p>
+
+                    <p>
+                        I enjoy experimenting with ideas, developing
+                        projects and continuously improving my
+                        technical and creative skills.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's connect <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="about-side glass reveal">
+
+                    <div class="about-icon">✳</div>
+
+                    <h3>Always Exploring</h3>
+
+                    <p>
+                        Learn. Experiment. Create. Improve.
+                    </p>
+
+                    <div class="about-side-bottom">
+                        <span>MY MINDSET</span>
+                        <span>∞</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading reveal">
+                <span class="section-number">02 / MY EXPERTISE</span>
+                <h2>Tools of my <span class="gradient-text">craft</span></h2>
+                <p>Technologies and tools I'm learning and exploring.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon html-icon">5</div>
+                        <span>01</span>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Web Structure</p>
+                    <div class="skill-bottom">
+                        <span>WEB DEVELOPMENT</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon css-icon">3</div>
+                        <span>02</span>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Design & Animation</p>
+                    <div class="skill-bottom">
+                        <span>WEB DEVELOPMENT</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon js-icon">JS</div>
+                        <span>03</span>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Interactive Websites</p>
+                    <div class="skill-bottom">
+                        <span>PROGRAMMING</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon cpp-icon">C++</div>
+                        <span>04</span>
+                    </div>
+                    <h3>C / C++</h3>
+                    <p>Programming Fundamentals</p>
+                    <div class="skill-bottom">
+                        <span>PROGRAMMING</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon java-icon">J</div>
+                        <span>05</span>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Object Oriented Programming</p>
+                    <div class="skill-bottom">
+                        <span>PROGRAMMING</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+                <article class="skill-card glass reveal">
+                    <div class="skill-top">
+                        <div class="skill-icon figma-icon">F</div>
+                        <span>06</span>
+                    </div>
+                    <h3>Figma</h3>
+                    <p>UI/UX Design</p>
+                    <div class="skill-bottom">
+                        <span>DESIGN</span>
+                        <span>↗</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading reveal">
+                <span class="section-number">03 / SELECTED WORK</span>
+                <h2>Ideas into <span class="gradient-text">reality</span></h2>
+                <p>Some of my creative concepts and projects.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-visual roomio">
+                        <span class="project-index">PROJECT 01</span>
+                        <div class="project-art">R</div>
+                        <span class="project-type">PRODUCT DESIGN</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-title">
+                            <h3>Roomio</h3>
+                            <span>↗</span>
+                        </div>
+                        <p>
+                            A PG finder platform concept for
+                            discovering accommodation, nearby
+                            transport and potential roommates.
+                        </p>
+                        <div class="project-tags">
+                            <span>Figma</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                </article>
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-visual mediguard">
+                        <span class="project-index">PROJECT 02</span>
+                        <div class="project-art">M</div>
+                        <span class="project-type">AI CONCEPT</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-title">
+                            <h3>MediGuard AI</h3>
+                            <span>↗</span>
+                        </div>
+                        <p>
+                            A pharmacy management concept
+                            focusing on inventory tracking
+                            and predictive stock forecasting.
+                        </p>
+                        <div class="project-tags">
+                            <span>AI</span>
+                            <span>Dashboard</span>
+                            <span>Web</span>
+                        </div>
+                    </div>
+
+                </article>
+
+                <article class="project-card glass reveal">
+
+                    <div class="project-visual repwise">
+                        <span class="project-index">PROJECT 03</span>
+                        <div class="project-art">R+</div>
+                        <span class="project-type">FITNESS APP</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-title">
+                            <h3>REPWISE</h3>
+                            <span>↗</span>
+                        </div>
+                        <p>
+                            A fitness application concept
+                            for calisthenics tracking,
+                            daily routines and nutrition planning.
+                        </p>
+                        <div class="project-tags">
+                            <span>UI Design</span>
+                            <span>Fitness</span>
+                            <span>App</span>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-card glass reveal">
+
+                <span class="section-number">04 / CONTACT</span>
+
+                <h2>
+                    Let's create something
+                    <span class="gradient-text">amazing</span>
+                </h2>
+
+                <p>
+                    Have a project idea or want to connect?
+                    I'd love to hear from you.
+                </p>
+
+                <!-- Replace the example email and mobile number below -->
+                <details class="contact-details">
+
+                    <summary class="btn btn-primary">
+                        View Contact Details <span>↗</span>
+                    </summary>
+
+                    <div class="contact-info">
+
+                        <a href="mailto:yourmail@gmail.com" class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">✉</span>
+                            <span class="contact-text">
+                                <small>EMAIL ADDRESS</small>
+                                <strong>kavinselvan8@gmail.com</strong>
+                            </span>
+                        </a>
+
+                        <a href="tel:+91XXXXXXXXXX" class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">☎</span>
+                            <span class="contact-text">
+                                <small>MOBILE NUMBER</small>
+                                <strong>+91 7825906120</strong>
+                            </span>
+                        </a>
+
+                    </div>
+
+                </details>
+
+                <div class="contact-decoration" aria-hidden="true">✳</div>
+
+            </div>
+
+        </section>
+
+    </main>
 
     <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Kavin S. All Rights Reserved.</p>
-        <p>Designed with creativity ✦</p>
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            KAVIN<span>S</span>
+        </a>
+
+        <p>Designed with creativity and curiosity.</p>
+
+        <p>© <span id="year"></span> Kavin S. All rights reserved.</p>
+
     </footer>
 
-
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
